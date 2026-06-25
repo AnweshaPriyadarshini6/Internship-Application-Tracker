@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internship Application Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📋 Internship Application Tracker</h1>
+    <p>Track and manage all your internship applications</p>
+
+    <button onclick="toggleDarkMode()">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<div class="stats">
+
+    <div class="stat-card">
+        <h3>Total</h3>
+        <p id="totalApps">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Interviews</h3>
+        <p id="interviewApps">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Selected</h3>
+        <p id="selectedApps">0</p>
+    </div>
+
+</div>
+
+<section class="card">
+
+    <h2>Add Application</h2>
+
+    <input
+    type="text"
+    id="company"
+    placeholder="Company Name">
+
+    <input
+    type="text"
+    id="role"
+    placeholder="Role">
+
+    <input
+    type="date"
+    id="dateApplied">
+
+    <select id="status">
+        <option>Applied</option>
+        <option>OA</option>
+        <option>Interview</option>
+        <option>Rejected</option>
+        <option>Selected</option>
+    </select>
+
+    <button onclick="addApplication()">
+        Add Application
+    </button>
+
+</section>
+
+<section class="card">
+
+    <h2>Search Applications</h2>
+
+    <input
+    type="text"
+    id="search"
+    placeholder="Search company..."
+    onkeyup="renderApplications()">
+
+</section>
+
+<section class="card">
+
+    <h2>Applications</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+
+        <tbody id="applicationList">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<footer>
+    Created by Anwesha Priyadarshini
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
